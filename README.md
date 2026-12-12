@@ -1,9 +1,9 @@
 HAProxy
 =========
 
-HAProxy can be used to proxy tcp connectons including PostgreSQL traffic.
-This role configures HAProxy so that PostgreSQL traffic can be proxies to PgVillage database servers.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+HAProxy can be used to proxy tcp connections including PostgreSQL traffic.
+This role configures HAProxy so that PostgreSQL traffic can be proxied to PgVillage database servers.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------

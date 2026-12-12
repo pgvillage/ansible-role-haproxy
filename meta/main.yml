@@ -4,8 +4,8 @@ galaxy_info:
   role_name: haproxy
   author: S. Mannem
   description: |
-    HAProxy can be used to proxy tcp connectons including PostgreSQL traffic.
-    This role configures HAProxy so that PostgreSQL traffic can be proxies to PgVillage database servers.
+    HAProxy can be used to proxy tcp connections including PostgreSQL traffic.
+    This role configures HAProxy so that PostgreSQL traffic can be proxied to PgVillage database servers.
 
   company: Nibble-IT
 
